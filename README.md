@@ -12,7 +12,7 @@ This repo contains:
 - **A Claude Code plugin** that bundles the server connection and a skill
 - **`creator-content-workflow`**, a skill for planning, drafting, adapting and reviewing social posts. It works with or without Repping.ai.
 
-> **Want end-to-end scheduling and analytics from your AI agent?** See [**social-media-scheduler-skill**](https://github.com/reppingai/social-media-scheduler-skill): one skill to schedule, bulk-schedule, cross-post and analyze posts on 20+ platforms from Claude Code, Codex, Cursor, Gemini CLI and ChatGPT.
+> **Want end-to-end scheduling and analytics from your AI agent?** See [**social-media-scheduler-skill**](https://github.com/reppingai/social-media-scheduler-skill): one skill to schedule, bulk-schedule, cross-post and analyze posts on 20 platforms from Claude Code, Codex, Cursor, Gemini CLI and ChatGPT.
 
 Full product documentation: [repping.ai/mcp](https://www.repping.ai/mcp)
 
