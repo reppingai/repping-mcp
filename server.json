@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.reppingai/repping",
-  "title": "Repping.ai",
-  "description": "Read and prepare posts, calendar, links and analytics in Repping.ai. Changes require human approval.",
-  "version": "1.0.0",
+  "title": "Repping.AI",
+  "description": "Make AI video and images, schedule posts and read analytics in Repping.AI. You approve each change.",
+  "version": "1.0.1",
   "websiteUrl": "https://www.repping.ai/mcp",
   "repository": {
     "url": "https://github.com/reppingai/repping-mcp",
