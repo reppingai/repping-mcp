@@ -26,12 +26,14 @@ Full product documentation: [repping.ai/mcp](https://www.repping.ai/mcp)
 | **ChatGPT** | Add a custom MCP connector with the server URL and OAuth authentication. Your plan and workspace settings control this option. |
 | **Cursor** | Copy [`examples/cursor-mcp.json`](examples/cursor-mcp.json) into `.cursor/mcp.json` |
 | **Codex CLI** | Add [`examples/codex-config.toml`](examples/codex-config.toml) to `~/.codex/config.toml` |
-| **Other MCP clients** | Streamable HTTP, OAuth 2.1 and PKCE |
-
 | **VS Code** | Add an HTTP MCP server named `repping` with the server URL |
 | **Gemini CLI, Windsurf** | Add a Streamable HTTP server named `repping` with the server URL |
+| **OpenClaw** | Merge the `mcp` block of [`examples/openclaw-mcp.json`](examples/openclaw-mcp.json) into your OpenClaw config, then run `openclaw mcp login repping` |
+| **Hermes Agent** | `hermes mcp add repping --url https://www.repping.ai/api/mcp --auth oauth` |
+| **Other MCP clients** | Streamable HTTP, OAuth 2.1 and PKCE |
 
-Desktop and terminal agents (Claude Code, Codex CLI, Cursor, VS Code, Windsurf, Gemini CLI) sign in through a callback on your own computer or through their app link. PKCE is always required.
+Desktop and terminal agents (Claude Code, Codex CLI, Cursor, VS Code, Windsurf, Gemini CLI, OpenClaw) sign in through a callback on your own computer or through their app link. PKCE is always required.
+OpenClaw returns to `http://127.0.0.1:<gateway-port>/oauth/mcp/callback` by default, which the server accepts. With `gateway.publicOrigin` set, OpenClaw returns to `<origin>/oauth/mcp/callback`. The server accepts it only when that origin is on the approved list.
 The standalone creator-content-workflow skill remains usable without an MCP connection.
 
 After a supported host connects, sign in to Repping.ai, choose one workspace and approve the requested access.
@@ -39,7 +41,7 @@ After a supported host connects, sign in to Repping.ai, choose one workspace and
 ## OAuth compatibility and directory health checks
 
 The server restricts OAuth redirects at client registration, authorization and token exchange.
-Web hosts must use an approved HTTPS origin. The defaults are `https://claude.ai`, `https://claude.com`, `https://chatgpt.com`, `https://chat.openai.com`, `https://vscode.dev` and `https://insiders.vscode.dev`.
+Web hosts must use an approved HTTPS origin. The defaults are `https://claude.ai`, `https://claude.com`, `https://chatgpt.com`, `https://chat.openai.com`, `https://vscode.dev`, `https://insiders.vscode.dev`, `https://agent.meta.ai`, `https://grok.com` and `https://www.cursor.com`. The last three are for Muse, Grok and Grok Bot. They come from reports by other server owners and are not yet confirmed by a connection from each app.
 Native agents may use a loopback callback (`127.0.0.1`, `localhost` or `[::1]`, any port) or a named app scheme: `cursor`, `vscode`, `vscode-insiders` or `windsurf`.
 Wildcards and arbitrary web origins are not accepted.
 Never disable this restriction to make a directory health check pass.
