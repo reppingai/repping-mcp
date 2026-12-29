@@ -3,7 +3,7 @@
 # Repping.ai MCP server and creator content skill
 
 Connect a supported OAuth MCP host to your [Repping.ai](https://www.repping.ai) workspace.
-Ask about your posts, calendar, [Link in Bio page](https://learn.repping.ai/features/link-in-bio) and analytics.
+Ask about your posts, calendar, [Link in Bio page](https://www.repping.ai/link-in-bio) and analytics.
 The assistant prepares changes, and **you approve each change in Repping.ai** before anything runs.
 
 This repo contains:
@@ -101,7 +101,7 @@ Install only the skill: copy the folder into `~/.claude/skills/`.
 - Website: [repping.ai](https://www.repping.ai)
 - MCP docs: [repping.ai/mcp](https://www.repping.ai/mcp)
 - Scheduling and analytics skill: [social-media-scheduler-skill](https://github.com/reppingai/social-media-scheduler-skill)
-- Free creator guides and tools: [learn.repping.ai](https://learn.repping.ai)
+- Free creator guides and tools: [repping.ai/blog](https://www.repping.ai/blog)
 - Support: support@repping.ai
 - Privacy: [repping.ai/privacy](https://www.repping.ai/privacy)
 
