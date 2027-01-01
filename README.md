@@ -16,6 +16,20 @@ This repo contains:
 
 Full product documentation: [repping.ai/mcp](https://www.repping.ai/mcp)
 
+## What an AI app can do on each platform
+
+This is a social media MCP server. One connection covers the 20 destinations of a Repping.ai workspace: Instagram, TikTok, YouTube, Facebook, LinkedIn, X, Threads, Pinterest, Bluesky, Mastodon, Reddit, Lemmy, Telegram, Discord, Slack, VK, WordPress, Medium, DEV Community and Hashnode.
+
+| Platform | Read | Prepare for your approval |
+| --- | --- | --- |
+| **Instagram** | Posts, calendar, post analytics, recent comments, Auto DM automations | Posts, carousels and Reels with a schedule time; comment-to-DM and DM keyword automations |
+| **TikTok, YouTube** | Posts, calendar, post analytics | Videos and Shorts with a schedule time |
+| **Facebook, Threads, LinkedIn, X, Pinterest, Bluesky, Mastodon, Reddit, VK, Lemmy** | Posts, calendar, post metrics where the platform gives them | Text, image and video posts with a schedule time |
+| **Blogs and chat** (WordPress, Medium, DEV Community, Hashnode, Telegram, Discord, Slack) | Posts and calendar | Articles and messages with a schedule time |
+
+The app also reads connected accounts and their health, the media library, the Link in Bio page and the credit balance, and it uploads image and video files.
+It cannot approve or publish by itself: the server has no approve tool. Each tool and its inputs are in the [MCP server reference](https://www.repping.ai/docs/mcp-reference).
+
 ## Quick start
 
 | Client | Setup |
